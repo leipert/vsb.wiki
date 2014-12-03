@@ -37,10 +37,10 @@
 * Bessere Visuelle Abgrenzung der Subjekte. Vor allem wenn zwei Subjekte hinzugefügt werden kann man nicht mehr erkennen welches welches ist. Ein dezenter Schatten würde sicherlich helfen. Ich könnte mir sehr gut Google Now style cards vorstellen, so z.B.: http://codepen.io/bennettfeely/pen/Ftczh (aber bitte ohne Animationen)
 
 ### Bugs
-* Sprache stellt sich ständig auf englisch zurück (z.b. nach reload oder nach "Arbeitsfläche leeren"
+* Sprache stellt sich ständig auf Englisch zurück (z.b. nach reload oder nach "Arbeitsfläche leeren"
 * Subjektfeld bleibt nach Auswahl oft leer
 * wenn man eine neues Subjekt anlegt kann dies nicht direkt bei "Liste alle" ausgewählt werden. Nach einem Export und anschließendem Neuladen ging es dann.
-* nach click auf Eigenschaft löschen wird die Eigentschaft zwar intern gelöscht, bleibt meistens aber sichbar, oftmals kann sie auch gar nicht gelöscht werden (js error http://hastebin.com/tafecufiro.rb)
-* nachdem subjekt gelöscht wird und die seite neu geladen wurde ist das subjekt wieder da
-* wenn man eine arbeitsfläche leert und neulädt ist alles wieder da. selbst wenn man dazwischen ein json geladen hat wird die vorherige arbeitsfläche wiederhergestellt
-* reload in der result Ansicht bringt einen leeren screen
+* nach Click auf Eigenschaft löschen wird die Eigenschaft zwar intern gelöscht, bleibt meistens aber sichbar, oftmals kann sie auch gar nicht gelöscht werden (js error http://hastebin.com/tafecufiro.rb)
+* nachdem Subjekt gelöscht wird und die Seite neu geladen wurde ist das Subjekt wieder da
+* wenn man eine Arbeitsfläche leert und neulädt ist alles wieder da. Selbst wenn man dazwischen ein json geladen hat wird die vorherige Arbeitsfläche wiederhergestellt
+* reload in der result-Ansicht bringt einen leeren Screen
