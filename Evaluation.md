@@ -27,7 +27,11 @@
 
 ### Welche Verträge haben das Budget Elektronische Medien/FM Klinik?
 ### Wo tritt AAAS als Lizenzgeber auf?
+* Ist nur möglich wenn ich weiß, dass AAAS nur als Lizenzgeber bei Vertragsbasisdaten vorkommen kann. Ein generelles "wo überall" ist nicht möglich.
+* [gist](https://gist.github.com/nucknorris/ed715fbe9fbcc459a6a5)
+
 ### Wieviele Verträge haben einen Rechnungspreis über 15000€?
+* Funktioniert, ähnlich wie bei Datum mit Filter
 
 ### Requests
 * Bessere Visuelle Abgrenzung der Subjekte. Vor allem wenn zwei Subjekte hinzugefügt werden kann man nicht mehr erkennen welches welches ist. Ein dezenter Schatten würde sicherlich helfen. Ich könnte mir sehr gut Google Now style cards vorstellen, so z.B.: http://codepen.io/bennettfeely/pen/Ftczh (aber bitte ohne Animationen)
