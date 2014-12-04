@@ -44,3 +44,4 @@
 * nachdem Subjekt gelöscht wird und die Seite neu geladen wurde ist das Subjekt wieder da
 * wenn man eine Arbeitsfläche leert und neulädt ist alles wieder da. Selbst wenn man dazwischen ein json geladen hat wird die vorherige Arbeitsfläche wiederhergestellt
 * reload in der result-Ansicht bringt einen leeren Screen
+* wie kann man den GSB zurücksetzen? Sämtliche Caches löschen bringt nichts. 
