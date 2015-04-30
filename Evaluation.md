@@ -1,8 +1,15 @@
+# Allgemeines
+* "Füge passendes Subjekt hinzu"-Popup: Range wird nicht beachtet
+* wenn man einmal eine Sprache ausgewählt hat, dann hat man keine Möglichkeit mehr, das wieder rückgängig zu machen.
+* "optional" sollte besser ersichtlich sein (z.B. gestrichelter Pfeil)
+*  
+
 # Beispielanfragen
 
 ## Finanzierung und Vertragspartner
 
 **1. Wieviele unserer Zeitschriften werden durch die DFG finanziert?**
+	* organization-name fehlt (Mglw. durch union lösbar?
 
 **2. Welche Verträge haben das Budget Elektronische Medien/FM Klinik?**
 
@@ -18,8 +25,7 @@
 * [gist](https://gist.github.com/nucknorris/ed715fbe9fbcc459a6a5)
 
 **7. Welche Titel und Pakete beziehen wir über das Sachsenkonsortium?**
-* funktioniert nicht, contractItem hat keine bibrm:contractItemOf Property
-* [https://gist.github.com/nucknorris/8543346bc8c03a567972](https://gist.github.com/nucknorris/8543346bc8c03a567972)
+* wieder Union-Problem (contractItemOf fehlt)
 
 
 ## Daten und Fristen
@@ -34,7 +40,7 @@
 
 ## Titel und Inhalte
 
-**1. Welche Titel sind im geichen Lizenzzeitraum mehreren Verträgen enthalten?**
+**1. Welche Titel sind im geichen Lizenzzeitraum in mehreren Verträgen enthalten?**
 
 **2. Welche Titel wurden im Jahr 2015 neu lizenziert, also 2014 noch nicht?**
 
